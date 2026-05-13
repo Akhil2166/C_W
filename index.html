@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Star Coffee Shop — Brewed with Love in Every Cup</title>
+<meta name="description" content="Star Coffee Shop serves freshly roasted specialty coffee, artisan pastries, and a cozy atmosphere. Order ahead or visit us today." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#" class="brand">
+      <span class="brand-mark">★</span>
+      <span>Star Coffee</span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn btn-ghost nav-cta">Visit Us</a>
+    <button class="menu-toggle" aria-label="Open menu" id="menuToggle">☰</button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <p class="eyebrow">Specialty coffee · Roasted daily</p>
+    <h1>Brewed with love,<br/>served with a smile.</h1>
+    <p class="sub">Discover handcrafted espresso, single-origin pour-overs, and warm pastries in the cosiest corner of town.</p>
+    <div class="hero-ctas">
+      <a href="#menu" class="btn btn-primary">Order Now</a>
+      <a href="#about" class="btn btn-outline">Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">What we serve</p>
+      <h2>Crafted for coffee lovers</h2>
+      <p class="lede">Every cup tells a story — sourced ethically, roasted slowly, and poured with care.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-icon">☕</div>
+        <h3>Signature Espresso</h3>
+        <p>Bold, velvety shots pulled from our house blend of Ethiopian and Brazilian beans.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🥐</div>
+        <h3>Fresh Pastries</h3>
+        <p>Buttery croissants, almond danishes, and seasonal cakes baked in-house every morning.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🌱</div>
+        <h3>Pour-Over Bar</h3>
+        <p>Single-origin coffees brewed by hand — explore tasting notes from around the world.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section about">
+  <div class="container about-grid">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1200&q=80" alt="Inside the Star Coffee Shop with warm lighting and wooden interiors" loading="lazy"/>
+    </div>
+    <div class="about-text">
+      <p class="eyebrow">About us</p>
+      <h2>A little corner of warmth.</h2>
+      <p>Star Coffee Shop started in 2015 as a tiny roastery with a big dream — to bring people together over genuinely great coffee. Today, our café is a neighbourhood favorite where regulars feel like family and every guest leaves a little brighter.</p>
+      <p>We source beans directly from small farms, roast them in-house, and brew each cup with intention. Stop by, slow down, and stay a while.</p>
+      <a href="#contact" class="btn btn-primary">Pay Us a Visit</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / Footer -->
+<footer id="contact" class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#" class="brand brand-light">
+        <span class="brand-mark">★</span>
+        <span>Star Coffee</span>
+      </a>
+      <p class="footer-tag">Brewed with love since 2015.</p>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      <p>123 Maple Street<br/>Downtown, NY 10001</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>+1 (555) 123-4567<br/>hello@starcoffee.example</p>
+    </div>
+    <div>
+      <h4>Say hi</h4>
+      <a href="https://wa.me/15551234567?text=Hi%20Star%20Coffee%2C%20I%27d%20like%20to%20place%20an%20order" target="_blank" rel="noopener" class="btn btn-whatsapp">
+        <span>💬</span> Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© <span id="year"></span> Star Coffee Shop. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
